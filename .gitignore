@@ -1,0 +1,24 @@
+# Archivo de entorno con API Key
+.env
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs y archivos de resultado
+logs.jsonl
+checklist_resultado.md
+respuesta_guiada_resultado.md
+itil_resultado.md
